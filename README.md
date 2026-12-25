@@ -72,6 +72,9 @@ Nancy_267345_Portfolio/
 │   ├── profile.jpg
 │   ├── tripmate.png
 │   ├── buspulse.png
+|   ├── oop.png
+|   ├── data sceince.png
+|   ├── python-django.jpg
 │   └── portfolio-screenshot.png
 │
 └── documents/
